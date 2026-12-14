@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>選択（電気電子）｜復習</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- ローカルファイルから読み込めるよう、通常のスクリプトを順番に実行 -->
+    <script defer src="js/settings.js"></script>
+    <script defer src="data/topic_01.js"></script>
+    <script defer src="data/topic_02.js"></script>
+    <script defer src="data/topic_03.js"></script>
+    <script defer src="data/topic_04.js"></script>
+    <script defer src="data/topic_05.js"></script>
+    <script defer src="data/topic_06.js"></script>
+    <script defer src="data/topic_07.js"></script>
+    <script defer src="data/topic_08.js"></script>
+    <script defer src="data/topic_09.js"></script>
+    <script defer src="data/topic_10.js"></script>
+    <script defer src="data/topic_11.js"></script>
+    <script defer src="data/topic_12.js"></script>
+    <script defer src="data/topic_13.js"></script>
+    <script defer src="js/practice.js"></script>
+    <script defer src="js/diagram.js"></script>
+    <script defer src="js/written.js"></script>
+    <script defer src="js/view.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+<body>
+    <header>
+        <small>専門学校ニホン国際ITカレッジ</small>
+        <h1>選択（電気電子）｜復習</h1>
+        <div id="summary"></div>
+    </header>
+    <main>
+        <nav aria-label="出題設定">
+            <select id="topic" aria-label="カテゴリ">
+                <option value="0">全カテゴリ</option>
+            </select>
+            <label><input type="checkbox" id="random"> ランダム</label>
+            <button id="start" class="primary">開始</button>
+        </nav>
+        <small>「開始」で選んだ範囲の最初から練習できます。記述問題では選択肢も表示できます。図はタップで拡大できます。</small>
+        <section id="card">
+            <div class="row">
+                <b id="title"></b>
+                <span id="score"></span>
+            </div>
+            <progress id="progress" aria-label="解答済みの問題数"></progress>
+            <div id="exercise">
+                <p id="instruction"></p>
+                <h2 id="question"></h2>
+                <p id="note"></p>
+                <img id="fig" alt="問題図を拡大" tabindex="0" role="button" hidden>
+                <form id="written" hidden>
+                    <input id="response" aria-label="解答" autocomplete="off" required>
+                    <button class="primary" type="submit">解答する</button>
+                    <button type="button" id="hint">選択肢を見る</button>
+                </form>
+                <div id="answers"></div>
+            </div>
+            <div id="result" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer>
+        Created by Yoshihiro Shimizu<br>
+        学生版 Ver. 1.4　更新日時 <span id="updated"></span>（日本時間）
+    </footer>
+    <dialog id="zoom" aria-label="拡大図">
+        <button>閉じる ×</button>
+        <img id="largeFigure" alt="問題の拡大図">
+    </dialog>
+</body>
+</html>

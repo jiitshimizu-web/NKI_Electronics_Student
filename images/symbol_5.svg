@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 112" width="256" height="112"><rect width="100%" height="100%" fill="white"/><g fill="white" stroke="#162532" stroke-width="2.4" stroke-linejoin="round">
+<text x="20" y="47" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">A</text>
+<path fill="none" d="M36 40H87"/>
+<text x="20" y="79" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">B</text>
+<path fill="none" d="M36 72H87"/>
+<g transform="translate(87,56)">
+<path fill="none" d="M0 -32H39 A32 32 0 0 1 39 32H0Z M71 0H86"/>
+</g>
+<path fill="none" d="M173 56H218"/>
+<text x="234" y="63" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">Q</text>
+</g></svg>

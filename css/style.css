@@ -1,0 +1,237 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eef3f7;
+    color: #152e46;
+    font: 16px/1.65 system-ui,sans-serif;
+}
+
+header {
+    background: #102c46;
+    color: white;
+    padding: 22px max(5%,calc(50% - 400px));
+}
+
+small,footer {
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 4px 0;
+}
+
+b {
+    color: #00756d;
+}
+
+header small {
+    color: #89e2d6;
+    letter-spacing: 2px;
+}
+
+main,footer {
+    width: min(94%,800px);
+    margin: 18px auto;
+}
+
+section,nav {
+    padding: clamp(14px,3vw,26px);
+    background: white;
+    border: 1px solid #dce5ec;
+    border-radius: 18px;
+    margin: 14px 0;
+}
+
+nav,.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+nav {
+    padding: 14px;
+}
+
+button,select {
+    background: white;
+    color: inherit;
+    border: 1px solid #b9cad7;
+    padding: 11px;
+    border-radius: 10px;
+    font: inherit;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+select {
+    flex: auto;
+}
+
+button:enabled:hover {
+    background: #e0f3f2;
+    color: #06443e;
+}
+
+button:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.primary {
+    background: #08756e;
+    color: white;
+    border-color: transparent;
+    font-weight: bold;
+}
+
+progress {
+    width: 100%;
+    height: 10px;
+    accent-color: #08877a;
+}
+
+h2 {
+    white-space: pre-line;
+    font-size: clamp(17px,3vw,21px);
+}
+
+img {
+    display: block;
+    margin: 12px auto;
+    max-width: 100%;
+    max-height: 300px;
+    cursor: zoom-in;
+}
+
+#answers {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 9px;
+}
+
+#answers button {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.good {
+    background: #def7ed;
+    color: #006848;
+    border-color: #139876;
+}
+
+.bad {
+    background: #fff0ec;
+    color: #a53623;
+    border-color: #cf5941;
+}
+
+article {
+    padding: 16px;
+    margin-top: 16px;
+    background: #f0f6fa;
+    border-radius: 12px;
+}
+
+footer {
+    text-align: center;
+    color: #50677a;
+}
+
+dialog {
+    width: min(96%,1000px);
+    border: none;
+    border-radius: 14px;
+}
+
+dialog img {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    cursor: zoom-out;
+}
+
+dialog::backdrop {
+    background: #102c46cc;
+}
+
+@media(max-width:520px) {
+    nav select:first-child {
+        width: 100%;
+    }
+    button,select {
+        font-size: 15px;
+    }
+}
+
+#fig {
+    width:  min(100%, 440px);
+    object-fit:  contain;
+}
+
+#fig.gate {
+    width:  min(100%, 250px);
+}
+
+footer {
+    padding-bottom:  18px;
+}
+
+
+[hidden] {
+    display: none !important;
+}
+
+/* Excelの大問文、補足、記述解答 */
+#instruction, #note, article p {
+    white-space: pre-line;
+}
+
+#note {
+    color: #126660;
+    font-weight: bold;
+}
+
+#written {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 14px 0;
+}
+
+#response {
+    flex: 1 1 180px;
+    min-width: 0;
+    font: inherit;
+    padding: 12px;
+    border: 1px solid #7894a9;
+    border-radius: 10px;
+}
+
+table {
+    width: min(100%, 340px);
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+td, th {
+    border: 1px solid #bed0dc;
+}
+
+th {
+    background: #123751;
+    color: white;
+}
+
+td:last-child {
+    color: #00675e;
+    background: #dbf4ed;
+    font-weight: bold;
+}

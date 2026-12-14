@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290"><rect width="100%" height="100%" fill="white"/><g fill="white" stroke="#162532" stroke-width="2.4" stroke-linejoin="round">
+<text x="18" y="131" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">A</text>
+<path fill="none" d="M34 125H101"/>
+<circle cx="63" cy="125" r="4" fill="#162532"/>
+<path fill="none" d="M63 125V39H320"/>
+<path fill="none" d="M101 111v28l26 -14Z"/>
+<circle cx="132" cy="125" r="5"/>
+<path fill="none" d="M137 125H166"/>
+<text x="18" y="163" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">B</text>
+<path fill="none" d="M34 157H101"/>
+<circle cx="63" cy="157" r="4" fill="#162532"/>
+<path fill="none" d="M63 157V243H320"/>
+<path fill="none" d="M101 143v28l26 -14Z"/>
+<circle cx="132" cy="157" r="5"/>
+<path fill="none" d="M137 157H166"/>
+<g transform="translate(166,141)">
+<path fill="none" d="M0 -32 Q48 -36 76 0 Q48 36 0 32 Q22 0 0 -32Z M76 0H86"/>
+<path fill="none" d="M0 -16H8.25"/>
+<path fill="none" d="M0 16H8.25"/>
+</g>
+<path fill="none" d="M252 141H282 M320 71H282V211H320"/>
+<circle cx="282" cy="141" r="4" fill="#162532"/>
+<g transform="translate(320,55)">
+<path fill="none" d="M0 -32H39 A32 32 0 0 1 39 32H0Z M71 0H86"/>
+</g>
+<g transform="translate(320,227)">
+<path fill="none" d="M0 -32 Q48 -36 76 0 Q48 36 0 32 Q22 0 0 -32Z M76 0H86"/>
+<path fill="none" d="M0 -16H8.25"/>
+<path fill="none" d="M0 16H8.25"/>
+</g>
+<path fill="none" d="M406 55H446V125H490 M406 227H446V157H490"/>
+<g transform="translate(490,141)">
+<path fill="none" d="M0 -32H39 A32 32 0 0 1 39 32H0Z M71 0H86"/>
+</g>
+<path fill="none" d="M576 141H607"/>
+<text x="622" y="148" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">X</text>
+</g></svg>

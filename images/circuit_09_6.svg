@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320"><rect width="100%" height="100%" fill="white"/><g fill="white" stroke="#162532" stroke-width="2.4" stroke-linejoin="round">
+<path fill="none" d="M100 119H32V261H564V119H315 M100 119V62H315V181H100Z"/>
+<circle cx="100" cy="119" r="4" fill="#162532"/>
+<text x="88" y="106" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">a</text>
+<circle cx="315" cy="119" r="4" fill="#162532"/>
+<text x="303" y="106" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">b</text>
+<circle cx="535" cy="119" r="4" fill="#162532"/>
+<text x="523" y="106" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">c</text>
+<rect x="211" y="49" width="74" height="26"/>
+<text x="248" y="41" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">R1</text>
+<rect x="171" y="168" width="74" height="26"/>
+<text x="208" y="160" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">16Ω</text>
+<circle cx="148" cy="62" r="17"/>
+<text x="148" y="69" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">A</text>
+<text x="148" y="38" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">250mA</text>
+<rect x="392" y="106" width="74" height="26"/>
+<text x="429" y="98" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">R2</text>
+<path fill="none" d="M366 119V55H492V119"/>
+<circle cx="366" cy="119" r="4" fill="#162532"/>
+<circle cx="492" cy="119" r="4" fill="#162532"/>
+<circle cx="429" cy="55" r="17"/>
+<text x="429" y="62" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">V</text>
+<text x="429" y="31" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">9V</text>
+<rect x="224" y="258" width="18" height="6" stroke="none"/>
+<path fill="none" d="M224 240v42 M242 250v22"/>
+<text x="233" y="304" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none"></text>
+<text x="207" y="253" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">+</text>
+<circle cx="451" cy="261" r="17"/>
+<text x="451" y="268" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">A</text>
+<text x="451" y="237" text-anchor="middle" fill="#102236" font-size="21" font-family="Arial,sans-serif" stroke="none">750mA</text>
+</g></svg>
